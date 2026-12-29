@@ -17,6 +17,58 @@ export const disciplinas = ['UX/UI', 'Desarrollo', 'Motion', 'Copywriting', 'Dis
 
 export const proyectos = [
   {
+    slug: 'rent-a-house',
+    titulo: 'Rent-A-House · Estrategia Editorial',
+    subtitulo: 'Propuesta interactiva de estética editorial, narrativa audiovisual y sistema de contenido inmobiliario en Venezuela',
+    anio: '2026',
+    disciplinas: ['UX/UI', 'Diseño gráfico', 'Copywriting', 'Desarrollo'],
+    rol: 'Estrategia de contenido, dirección visual editorial, diseño gráfico y desarrollo web',
+    duracion: 'Pieza conceptual de portafolio',
+    equipo: 'Proyecto propio, construido con IA como copiloto visual y de código',
+    herramientas: ['Dirección de arte', 'HTML/CSS/JS', 'Sistemas de diseño', 'Copywriting', 'Guion audiovisual'],
+    portada: `${I}/rent-a-house/portada.webp`,
+    destacado: false,
+    enlace: { label: 'Abrir propuesta interactiva', url: '/demos/rent-a-house/' },
+    resumen: 'Ecosistema completo de contenido inmobiliario para asesores de Rent-A-House en Venezuela: 5 pilares, 28 formatos demostrados en vivo y 4 entregables operativos.',
+    intencion: 'En el mercado inmobiliario venezolano, el cliente no solo compra metros cuadrados; busca certezas operativas (pozo propio, planta eléctrica 100 %, fibra óptica, seguridad) y una proyección clara de cómo vivirá en el espacio. La intención fue diseñar una propuesta demostrable en vivo que comunique nuestra capacidad para transformar perfiles tradicionales de asesores y franquicias como Rent-A-House en vitrinas editoriales de diseño, estilo de vida y conversión.',
+    reto: 'Plasmar los 5 pilares estratégicos y los 4 entregables sin caer en un PDF plano ni en un catálogo frío: adaptar los colores de la franquicia (rojo, azul y blanco) a una línea gráfica moderna y minimalista, y hacer que cada formato —desde la grilla de Instagram hasta los tours Vacío/Amoblado, Día/Noche, encuestas A/B y calendario mensual— se pudiera tocar y probar directamente en pantalla.',
+    roadmap: [
+      { fase: 'Identidad', titulo: 'Reinterpretar la franquicia en clave editorial', texto: 'Traduje el rojo, azul y blanco de Rent-A-House a una regla 70/20/10 (papel marfil, azul marino arquitectónico y acento carmín medido) más identidades cromáticas sutiles por tipo de inmueble.' },
+      { fase: 'Pilar 1', titulo: 'Estética editorial y sistema de diseño', texto: 'Moodboards de potencial visual, macro detalles arquitectónicos, simulador de grilla 3×3 (editorial vs. tradicional) y Lookbook digital interactivo de 4 láminas que sustituye la ficha de WhatsApp.' },
+      { fase: 'Pilar 2', titulo: 'Narrativa audiovisual y comparadores reales', texto: 'Sección en modo cine oscuro con tours POV, formato «3 Razones», sliders arrastrables Vacío vs. Amoblado y Día vs. Noche, guion ASMR inmobiliario, laboratorio LUT de Color Grading y copywriting vivencial.' },
+      { fase: 'Pilar 3', titulo: 'Vender el entorno (hiperlocal)', texto: 'Hyperlapse «a 5 minutos de tu puerta», micro-guías de estilo de vida y reseñas documentales del vecindario (fines de semana, horas pico, iluminación nocturna y áreas verdes).' },
+      { fase: 'Pilar 4', titulo: 'Autoridad, transparencia y educación', texto: 'Radiografía del inmueble en carrusel, «El Rincón Favorito» con puntos interactivos, perfiles de comprador, mercado local, guía ROI, transparencia radical, checklists guardables y glosario visual.' },
+      { fase: 'Pilar 5', titulo: 'Historias interactivas y entregables', texto: 'Cuatro marcos 9:16 probables en vivo (cuenta regresiva, encuestas A/B votables, detrás de cámara y caso de éxito), manual rápido, kit de plantillas y calendario editorial mensual filtrable.' },
+    ],
+    decisiones: [
+      { t: 'Demostrar cada formato en vez de solo describirlo', d: 'Sliders antes/después alineados al píxel, encuestas votables, checklists marcables y filtros de calendario convierten una estrategia de contenido en una experiencia tangible.' },
+      { t: 'Certezas venezolanas en primer plano', d: 'Pozo de agua, planta eléctrica 100 %, fibra simétrica y vigilancia se integran con elegancia editorial para responder lo que realmente decide una compra en el país.' },
+      { t: 'Web conceptual no operativa, 100 % rápida', d: 'Empaquetada en HTML, CSS y JavaScript limpios con fuentes autoalojadas y fotografía WebP optimizada para abrir en vivo desde el portafolio sin dependencias externas.' },
+    ],
+    metricas: [
+      { v: '5', l: 'pilares estratégicos' },
+      { v: '28', l: 'formatos demostrados' },
+      { v: '4', l: 'entregables operativos' },
+      { v: '100 %', l: 'interactiva en vivo' },
+    ],
+    galeria: [
+      { tipo: 'scroll', src: `${I}/rent-a-house/inicio-full.webp`, alt: 'Recorrido completo de la propuesta editorial interactiva para Rent-A-House Venezuela', cap: 'Vista completa de la propuesta: del enfoque estratégico a los 5 pilares interactivos y los 4 entregables.' },
+      { tipo: 'img', src: `${I}/rent-a-house/pilar1-grilla.webp`, alt: 'Simulador interactivo de Grilla Editorial vs Feed Tradicional', cap: 'Pilar 1: comparador en vivo entre un feed tradicional saturado y una grilla editorial estandarizada.' },
+      { tipo: 'img', src: `${I}/rent-a-house/pilar2-video.webp`, alt: 'Sliders interactivos Vacío vs Amoblado y Día vs Noche en modo cine', cap: 'Pilar 2: laboratorio audiovisual con sliders arrastrables Vacío/Amoblado y Día/Noche alineados al píxel.' },
+      { tipo: 'grid', items: [
+        { src: `${I}/rent-a-house/pilar5-historias.webp`, alt: 'Cuatro historias 9:16 interactivas con cuenta regresiva y encuestas A/B' },
+        { src: `${I}/rent-a-house/entregables.webp`, alt: 'Manual de estilo, kit de plantillas y calendario editorial mensual filtrable' },
+      ], cap: 'Pilar 5 (Historias interactivas 9:16) y Entregables (manual de estilo, plantillas y calendario mensual filtrable).' },
+      { tipo: 'grid', movil: true, items: [
+        { src: `${I}/rent-a-house/movil-inicio.webp`, alt: 'Propuesta Rent-A-House inicio en móvil' },
+        { src: `${I}/rent-a-house/movil-video.webp`, alt: 'Sliders de video en móvil' },
+        { src: `${I}/rent-a-house/movil-historias.webp`, alt: 'Historias interactivas en móvil' },
+      ], cap: 'Diseño adaptable pensado para presentarse directamente desde el teléfono a asesores y directores de franquicia.' },
+    ],
+    aprendizaje: 'Una estrategia de redes y contenido se entiende diez veces mejor cuando el cliente puede deslizar un antes/después, votar una historia y ver cómo respirará su perfil antes de grabar el primer video.',
+    relacionados: ['alza', 'orus'],
+  },
+  {
     slug: 'alza',
     titulo: 'Alza Tech Studio',
     subtitulo: 'Estudio boutique de ingeniería de software comercial, tienda PWA y Mini-ERP operativo de 14 módulos',
@@ -1096,6 +1148,10 @@ export const proyectos = [
 // `capas` compone el cartel de los destacados: posición (x, y) y ancho (w) en % del escenario, giro (r),
 // velocidad de parallax (v). tipo: 'tel' (teléfono), 'pan' (captura con marco) o 'libre' (recorte sin fondo).
 export const estilo = {
+  'rent-a-house': { bg: '#0C1E38', ink: '#F7F5F0', capas: [
+    { tipo: 'pan', src: `${I}/rent-a-house/inicio-desk.webp`, x: 2, y: 10, w: 78, r: -2, v: .5 },
+    { tipo: 'tel', src: `${I}/rent-a-house/movil-inicio.webp`, x: 72, y: 26, w: 25, r: 6, v: 1.1 },
+  ] },
   alza: { bg: '#14221C', ink: '#E6F5EE', capas: [
     { tipo: 'pan', src: `${I}/alza/inicio-desk.webp`, x: 2, y: 10, w: 78, r: -2, v: .5 },
     { tipo: 'tel', src: `${I}/alza/movil-inicio.webp`, x: 72, y: 26, w: 25, r: 6, v: 1.1 },

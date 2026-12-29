@@ -1,6 +1,6 @@
 # Portafolio · Alejandro Hurtado Martín · Contexto del proyecto
 
-> Última actualización: **25/11/2026**. Si trabajas en este proyecto en un chat nuevo, **lee este archivo antes de empezar**. Responde siempre en español.
+> Última actualización: **29/12/2026**. Si trabajas en este proyecto en un chat nuevo, **lee este archivo antes de empezar**. Responde siempre en español.
 
 ## 1. Qué es
 
@@ -56,6 +56,8 @@ Historial de sincronizaciones:
 - 09/10/2026: **Caudal** (app de escritorio de finanzas personales, código en `C:\Users\mrlej\OneDrive\Documents\caudal`, misma arquitectura que DiskPulse). Capturas con `_fuente/capturar_caudal.py` (Edge sin ventana a 1600x1090 → recorte 1600x1000; requiere `python app.py --no-open --data-dir .devdata` con datos de ejemplo; tema forzado con `?theme=` y vista con `#vista`). Incluye 3 páginas del manual PDF (`caudal/docs`). Portada en `_fuente/portadas.py`. Destacado. Textos redactados por Claude a partir del código: confirmar con el usuario.
 
 - 25/11/2026: Actualización mayor: se añadieron **Alza Tech Studio** (`E:\Alza\alza-tech-studio`, `https://alza-tech-studio.pages.dev`), **Orus · Academia de tenis** (`https://orus-tennis.pages.dev`), **P2P Desk** (capturas en modo simulación `paper` + `P2P_DEMO=1`) y **Tutorial Studio** (app Electron de grabación con auto-zoom); se actualizó **BoKditos** (`C:\Users\mrlej\bokditos`, `https://bokditos.pages.dev`, tienda + ERP real en vivo) y **Caudal** a su versión 2.4 multiplataforma (`https://caudal-1id.pages.dev`). Orden principal definido por el usuario: Alza, Caudal, BoKditos, StickerCom, Wander, Orus, DiskPulse, Mixing Kit, Tutorial Studio, P2P Desk. Scripts: `_fuente/capturar_nuevos.mjs`, `_fuente/procesar_nuevos.py`, `_fuente/capturar_alza_bokditos.mjs` y `_fuente/procesar_alza_bokditos.py`. También se añadió `og:image` individual por proyecto en `scripts/build.mjs`.
+
+- 29/12/2026: Se añadió **Rent-A-House · Estrategia Editorial** (`/proyectos/rent-a-house/`, fuente en `E:\Claude\Proyectos\Rent-A-House-Editorial`): propuesta interactiva de contenido inmobiliario (5 pilares, 28 formatos y 4 entregables). Incluye galería WebP + portada 1600×1000 en `src/assets/img/rent-a-house/` y la demo interactiva autoalojada (0 peticiones externas, 100 % compatible con la CSP) en `src/static/demos/rent-a-house/` enlazada desde `/demos/rent-a-house/`.
 
 Herramientas usadas por los scripts: Python 3 con Pillow, PyMuPDF, numpy y scipy; Edge sin ventana para capturas (`_fuente/capturar.py`).
 
